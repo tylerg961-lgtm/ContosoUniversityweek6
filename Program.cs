@@ -16,6 +16,9 @@ public class Program
 
         builder.Services.AddDatabaseDeveloperPageExceptionFilter();
 
+        // Add health checks
+        builder.Services.AddHealthChecks();
+
         var app = builder.Build();
 
         if (!app.Environment.IsDevelopment())
@@ -44,6 +47,9 @@ public class Program
         app.UseRouting();
 
         app.UseAuthorization();
+
+        // Map /healthz endpoint
+        app.MapHealthChecks("/healthz");
 
         app.MapRazorPages();
 

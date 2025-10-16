@@ -4,6 +4,8 @@
     <TargetFramework>net9.0</TargetFramework>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>c05f34ed-2d21-443a-98a4-198399972fcc</UserSecretsId>
+    <StartupObject>ContosoUniversity.Program</StartupObject>
   </PropertyGroup>
 
   <ItemGroup>
